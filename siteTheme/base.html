@@ -71,13 +71,15 @@
     </head>
 
     <body>
-        <div class="container py-3">
+      <div class="container py-3">
+	    <div id="kaoBanner"></div>
+            <script src="https://keepandroidopen.org/banner.js?hidebutton=off&id=kaoBanner"></script>
             <header>
                 {%- block header %}
                     {% include "/modules/header.html" %}
                 {%- endblock %}
             </header>
-
+	    
             <main>
                 {%- block search_button %}
                     {%- if 'search' in config['plugins'] %}{%- include "searchbox.html" %}{%- endif %}
