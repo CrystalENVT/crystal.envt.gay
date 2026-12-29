@@ -12,5 +12,5 @@ jobs:
           fetch-depth: 0
       - run: rm .gitignore
       - run: sudo apt-get install -y python3-pip
-      - run: sudo pip3 install -r requirements.txt
+      - run: sudo pip3 install -r requirements.txt --root-user-action=ignore
       - run: properdocs gh-deploy --verbose --strict
